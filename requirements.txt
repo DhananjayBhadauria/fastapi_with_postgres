@@ -6,3 +6,4 @@ python-dotenv
 psycopg[binary]
 jinja2
 python-multipart
+pydantic[email]
