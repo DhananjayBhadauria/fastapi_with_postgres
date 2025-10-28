@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: fastapi-app
+    env: python
+    branch: main
+    plan: starter       # choose appropriate plan
+    buildCommand: pip install -r requirements.txt
+    startCommand: ./start.sh
+    envVars:
+      - key: PORT
+        value: "10000"   # optional; Render also provides PORT env automatically
+databases:
+  - name: fastapi-db
+    databaseName: fastapi_db
+    user: fastapi_user
+    plan: starter

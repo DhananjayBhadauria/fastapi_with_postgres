@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+tortoise-orm[asyncpg]
+aerich
+python-dotenv
+psycopg[binary]
+jinja2
+python-multipart
